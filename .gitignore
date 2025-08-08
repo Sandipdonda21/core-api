@@ -1,0 +1,23 @@
+# .NET Core Build Folders
+bin/
+obj/
+
+# User-specific files
+.vscode/
+.idea/
+
+# Windows-specific files
+Thumbs.db
+ehthumbs.db
+
+# JetBrains Rider/IntelliJ IDEA files
+.idea/
+
+# VS Code settings folder
+.vscode/
+
+# ASP.NET temporary files
+wwwroot/
+
+# Azure Web App Settings
+.env
